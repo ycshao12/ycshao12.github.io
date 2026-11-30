@@ -7,9 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Yuchen Shao（邵语辰）is a third-year Ph.D. student of Software Engineering Institute, [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and [Shanghai Innovation Institute](https://www.sii.edu.cn/), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). Her undergraduate studies were undertaken at [Shanghai University](https://en.shu.edu.cn/) (2019–2023).   
-
-In Fall 2026, she joins the [Test Lab](https://nus-test.github.io/people/) at the National University of Singapore as a visiting student, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
+Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering Institute, [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and [Shanghai Innovation Institute](https://www.sii.edu.cn/), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). She was fortunate to be a visiting student at the [Test Lab](https://nus-test.github.io/people/), National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
 
 ## Research Interest
 - SE for AI
