@@ -4,60 +4,75 @@
    ========================================================================== */
 
 :root {
-  --global-base-color: #7c6bb5;
-  --global-bg-color: #fcfbfe;
-  --global-border-color: #e9e4f2;
-  --global-code-background-color: #f5f2fb;
-  --global-code-text-color: #4a4358;
-  --global-link-color: #6352a4;
-  --global-link-color-hover: #473a86;
-  --global-link-color-visited: #7e73ab;
-  --global-masthead-link-color: #4a4358;
-  --global-masthead-link-color-hover: #6352a4;
-  --global-text-color: #3b3247;
-  --global-text-color-light: #8d86a0;
-  --global-thead-color: #eee9f7;
+  --global-base-color: #5d54a3;
+  --global-bg-color: #ffffff;
+  --global-border-color: #e8e5f0;
+  --global-code-background-color: #f5f3fa;
+  --global-code-text-color: #413956;
+  --global-link-color: #4b418c;
+  --global-link-color-hover: #352d66;
+  --global-link-color-visited: #6f68a0;
+  --global-masthead-link-color: #40384e;
+  --global-masthead-link-color-hover: #4b418c;
+  --global-text-color: #332c3f;
+  --global-text-color-light: #817a91;
+  --global-thead-color: #efecf6;
 
-  --cat-accent: #7c6bb5;
-  --cat-accent-deep: #5d4b9e;
-  --cat-accent-soft: #ece6f8;
+  --cat-accent: #5d54a3;
+  --cat-accent-deep: #463c82;
+  --cat-accent-soft: #eeebf8;
 }
 
 ::selection {
-  background: #e8e0f7;
-  color: #443467;
+  background: #e4def7;
+  color: #3a2f66;
 }
 
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background:
-    radial-gradient(1100px 420px at 90% -8%, rgba(124, 107, 181, 0.09), transparent 60%),
-    radial-gradient(900px 380px at -8% 0%, rgba(109, 92, 158, 0.06), transparent 55%),
-    var(--global-bg-color);
+  background: #ffffff;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: "Avenir Next", Avenir, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 700;
   letter-spacing: -0.01em;
 }
 
-a {
-  -webkit-transition: color 0.18s ease, border-color 0.18s ease;
-  transition: color 0.18s ease, border-color 0.18s ease;
+/* Section headings are strong, body text stays normal */
+.page__content {
+  h2, h3, h4, h5, h6 {
+    color: #2d2638;
+  }
 }
 
-/* Masthead: translucent and calm */
+/* Restore normal weight for body text that inherited bold */
+.page__content p,
+.page__content li,
+.page__content blockquote {
+  font-weight: 400;
+}
+
+a {
+  -webkit-transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+/* Masthead: white, crisp, quiet */
 .masthead {
-  background: rgba(252, 251, 254, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   -webkit-backdrop-filter: saturate(120%) blur(10px);
   backdrop-filter: saturate(120%) blur(10px);
-  border-bottom: 1px solid #e9e4f2;
-  box-shadow: 0 1px 10px rgba(93, 75, 158, 0.05);
+  border-bottom: 1px solid #e8e5f0;
+  box-shadow: none;
 }
 
 .masthead__menu-item--lg a {
-  color: var(--global-masthead-link-color);
+  color: #2d2638;
+  font-weight: 700;
 
   &:hover {
     color: var(--cat-accent-deep);
@@ -72,7 +87,7 @@ a {
   }
 }
 
-/* Section headings get a restrained violet underline */
+/* A single refined violet underline for section headings */
 .page__content h2 {
   position: relative;
   padding-bottom: 0.45em;
@@ -84,9 +99,9 @@ a {
     left: 0;
     bottom: -1px;
     width: 3.2em;
-    height: 3px;
-    border-radius: 3px;
-    background: linear-gradient(90deg, #7c6bb5, #cbc0ee);
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #5d54a3, #bab1e0);
   }
 }
 
@@ -98,24 +113,54 @@ li > code {
   color: var(--global-code-text-color);
 }
 
-/* Highlight Yuchen Shao's name in publication author lists */
-.page__content strong .pub-name,
+/* Publication entries: keep the default single-line flow elements normal */
+.page__content ul li,
+.page__content ol li {
+  font-weight: 400;
+}
+
+/* Only the publication title is emphasized */
+.page__content .pub-title {
+  font-weight: 700;
+  color: #2d2638;
+}
+
+/* Author highlighter: name only, no forced bold */
 .page__content .pub-name {
-  color: #6a4fb8;
+  color: #4b418c;
+  font-weight: 600;
+}
+
+/* Award lines: italic, normal weight, muted violet-gray */
+.page__content .pub-note {
+  font-style: italic;
+  font-weight: 400;
+  color: #6a6178;
+}
+
+/* Venue line: muted and refined */
+.page__content .pub-venue {
+  font-weight: 400;
+  color: #554b6b;
+}
+
+/* Paper / Artifact links stay as normal inline links */
+.page__content .pub-links {
+  font-weight: 400;
 }
 
 /* Avatar */
 .author__avatar {
   img {
     border-radius: 50%;
-    box-shadow: 0 8px 22px rgba(93, 75, 158, 0.16);
+    box-shadow: 0 8px 22px rgba(72, 60, 130, 0.16);
     -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 
     &:hover {
       -webkit-transform: scale(1.03);
       transform: scale(1.03);
-      box-shadow: 0 12px 28px rgba(93, 75, 158, 0.22);
+      box-shadow: 0 12px 28px rgba(72, 60, 130, 0.22);
     }
 
     @include breakpoint($large) {
@@ -127,7 +172,7 @@ li > code {
 .sidebar .author__name {
   font-size: $type-size-4;
   font-weight: 700;
-  color: #312a45;
+  color: #2d2638;
 }
 
 .sidebar .author__bio {
@@ -142,9 +187,9 @@ li > code {
   transition: color 0.18s ease, background 0.18s ease;
 
   &:hover {
-    background: rgba(236, 230, 248, 0.7);
+    background: rgba(238, 235, 248, 0.8);
     text-decoration: none;
-    color: #473a86;
+    color: #352d66;
   }
 }
 
@@ -165,10 +210,10 @@ ul.social-icons li {
 
 /* Softer buttons */
 .btn {
-  box-shadow: 0 2px 8px rgba(93, 75, 158, 0.1);
+  box-shadow: 0 2px 8px rgba(72, 60, 130, 0.08);
 }
 
 /* Horizontal rules */
 hr {
-  border-top: 1px solid #eeeaf6;
+  border-top: 1px solid #efecf6;
 }

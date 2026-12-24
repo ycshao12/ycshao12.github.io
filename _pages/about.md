@@ -15,49 +15,49 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 
 ## Publications
 2027
-1. **Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates**  
-   Ziqun Bao, Xinyu Zhang, **<span class="pub-name">Yuchen Shao</span>**, Chengcheng Wan\*
-   **ICLR 2027**
+1. <span class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</span>  
+   Ziqun Bao, Xinyu Zhang, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan\*  
+   The Fifteenth International Conference on Learning Representations (ICLR 2027)
 
-2. **FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval**  
-   Long Yang, Yu Mao, **<span class="pub-name">Yuchen Shao</span>**, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan\*, Liang Shi\*
-   **IEEE TC**
+2. <span class="pub-title">FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval</span>  
+   Long Yang, Yu Mao, <span class="pub-name">Yuchen Shao</span>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan\*, Liang Shi\*  
+   IEEE Transactions on Computers (TC)
 
 2026
-3. **Datura: Progressive Red Teaming Testing for Tool Invocation Chain in LLM Agents**  
-   **<span class="pub-name">Yuchen Shao</span>**, Ziqun Bao, Yuheng Huang, Yuling Shi, Mingyu Weng, Yiwen Sun, Long Yang, Lei Ma, Ting Su, Chengcheng Wan\*
-   *Awarded Artifact Available, Functional and Reusable Badges at ISSTA 2026 Artifact Evaluation*
-   **ISSTA 2026**
+3. <span class="pub-title">Datura: Progressive Red Teaming Testing for Tool Invocation Chain in LLM Agents</span>  
+   <span class="pub-name">Yuchen Shao</span>, Ziqun Bao, Yuheng Huang, Yuling Shi, Mingyu Weng, Yiwen Sun, Long Yang, Lei Ma, Ting Su, Chengcheng Wan\*  
+   <span class="pub-note">Awarded Artifact Available, Functional and Reusable Badges at ISSTA 2026 Artifact Evaluation</span>  
+   International Symposium on Software Testing and Analysis (ISSTA 2026)
 
-4. **Comfrey: Mitigating Integration Failures in LLM-enabled Software at Run-Time**  
-   **<span class="pub-name">Yuchen Shao</span>**, Yuheng Huang, Jiazhen Zou, Yuling Shi, Long Yang, Lei Ma, Ting Su, Chengcheng Wan\*
-   **ICSE 2026**
+4. <span class="pub-title">Comfrey: Mitigating Integration Failures in LLM-enabled Software at Run-Time</span>  
+   <span class="pub-name">Yuchen Shao</span>, Yuheng Huang, Jiazhen Zou, Yuling Shi, Long Yang, Lei Ma, Ting Su, Chengcheng Wan\*  
+   International Conference on Software Engineering (ICSE 2026)
 
-5. **Understanding the Fundamental Design Decisions of Retrieval-Augmented Generation Systems**  
-   Shengming Zhao, **<span class="pub-name">Yuchen Shao</span>**, Yuheng Huang, Jiayang Song, Zhijie Wang, Chengcheng Wan\*, Lei Ma\*
-   **TOSEM 2026**
-   [Paper](https://arxiv.org/abs/2411.19463v2)
+5. <span class="pub-title">Understanding the Fundamental Design Decisions of Retrieval-Augmented Generation Systems</span>  
+   Shengming Zhao, <span class="pub-name">Yuchen Shao</span>, Yuheng Huang, Jiayang Song, Zhijie Wang, Chengcheng Wan\*, Lei Ma\*  
+   ACM Transactions on Software Engineering and Methodology (TOSEM 2026)  
+   <span class="pub-links">[Paper](https://arxiv.org/abs/2411.19463v2)</span>
 
-6. **PADD: Prefix-based Attention Divergence Detector for LLM Jailbreaks**  
-   Ziqun Bao, Jiaqiang Niu, **<span class="pub-name">Yuchen Shao</span>**, Chengcheng Wan\*
-   **WWW 2026**
+6. <span class="pub-title">PADD: Prefix-based Attention Divergence Detector for LLM Jailbreaks</span>  
+   Ziqun Bao, Jiaqiang Niu, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan\*  
+   The Web Conference 2026 (WWW 2026)
 
-7. **Understanding, Detecting, and Repairing Real-World In-Context-Learning-Based Text-to-SQL Errors**  
-   Jiawei Shen, Chengcheng Wan\*, Ruoyi Qiao, Jiazhen Zou, Hang Xu, **<span class="pub-name">Yuchen Shao</span>**, Yueling Zhang, Weikai Miao, Geguang Pu\*
-   **FSE 2026**
-   [Paper](https://arxiv.org/abs/2501.09310)
+7. <span class="pub-title">Understanding, Detecting, and Repairing Real-World In-Context-Learning-Based Text-to-SQL Errors</span>  
+   Jiawei Shen, Chengcheng Wan\*, Ruoyi Qiao, Jiazhen Zou, Hang Xu, <span class="pub-name">Yuchen Shao</span>, Yueling Zhang, Weikai Miao, Geguang Pu\*  
+   The ACM International Conference on the Foundations of Software Engineering (FSE 2026)  
+   <span class="pub-links">[Paper](https://arxiv.org/abs/2501.09310)</span>
 
-8. **OmniStore: Towards a Unified Standard for Cost-Efficient, High-Performance Multi-modal Storage**  
-   Long Yang, **<span class="pub-name">Yuchen Shao</span>**, Chengcheng Wan\*, Liang Shi\*
-   **FAST 2026 WiPs and Posters**
+8. <span class="pub-title">OmniStore: Towards a Unified Standard for Cost-Efficient, High-Performance Multi-modal Storage</span>  
+   Long Yang, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan\*, Liang Shi\*  
+   The 24th USENIX Conference on File and Storage Technologies (FAST 2026 WiPs and Posters)
 
 2025
-9. **Are LLMs Correctly Integrated into Software Systems?**  
-   **<span class="pub-name">Yuchen Shao</span>**, Yuheng Huang, Jiawei Shen, Lei Ma, Ting Su, Chengcheng Wan\*
-   **ICSE 2025**
-   *Awarded ACM Artifacts Available Badge at ICSE 2025 Artifact Evaluation*
-   *Awarded the 2025 Youth Outstanding Paper Award by the Shanghai Association for Artificial Intelligence*
-   [Paper](https://arxiv.org/abs/2407.05138) · [Artifact](https://github.com/ecnusse/Hydrangea)
+9. <span class="pub-title">Are LLMs Correctly Integrated into Software Systems?</span>  
+   <span class="pub-name">Yuchen Shao</span>, Yuheng Huang, Jiawei Shen, Lei Ma, Ting Su, Chengcheng Wan\*  
+   <span class="pub-note">Awarded ACM Artifacts Available Badge at ICSE 2025 Artifact Evaluation</span>  
+   <span class="pub-note">Awarded the 2025 Youth Outstanding Paper Award by the Shanghai Association for Artificial Intelligence</span>  
+   International Conference on Software Engineering (ICSE 2025)  
+   <span class="pub-links">[Paper](https://arxiv.org/abs/2407.05138) &middot; [Artifact](https://github.com/ecnusse/Hydrangea)</span>
 
 ## News
 - One misintegration case identified in our defect library Hydrangea has been officially and publicly assigned CVE-2025-45150.
