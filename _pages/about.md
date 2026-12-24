@@ -14,6 +14,14 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 - LLM Security
 
 ## Publications
+**2027**
+- Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates  
+  Ziqun Bao, Xinyu Zhang, <u>Yuchen Shao</u>, Chengcheng Wan\*  
+  The Fifteenth International Conference on Learning Representations (ICLR'27)
+
+- FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval  
+  Long Yang, Yu Mao, <u>Yuchen Shao</u>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan\*, Liang Shi\*  
+  IEEE Transactions on Computers (TC)
 
 **2026**
 
