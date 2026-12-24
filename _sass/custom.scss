@@ -1,0 +1,168 @@
+/* ==========================================================================
+   Custom politeness for Yuchen Shao's homepage
+   Overrides the default academicpages theme without changing the template.
+   ========================================================================== */
+
+:root {
+  --global-base-color: #b0486e;
+  --global-bg-color: #fffcfa;
+  --global-border-color: #f1e3e8;
+  --global-code-background-color: #fbf2f5;
+  --global-code-text-color: #5d4a52;
+  --global-link-color: #b0486e;
+  --global-link-color-hover: #8b3c5a;
+  --global-link-color-visited: #a56a7e;
+  --global-masthead-link-color: #5d4a52;
+  --global-masthead-link-color-hover: #b0486e;
+  --global-text-color: #40363c;
+  --global-text-color-light: #8c7c83;
+  --global-thead-color: #f7ebef;
+
+  --cat-rose: #d988a5;
+  --cat-rose-soft: #f7dce3;
+  --cat-cream: #fff7f3;
+}
+
+::selection {
+  background: #f7dce3;
+  color: #6d344a;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(247, 220, 227, 0.35), transparent 60%),
+    radial-gradient(900px 420px at -10% 0%, rgba(255, 241, 235, 0.55), transparent 55%),
+    var(--global-bg-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Avenir Next", Avenir, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+a {
+  -webkit-transition: color 0.18s ease, border-color 0.18s ease;
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+/* Masthead: translucent and friendly */
+.masthead {
+  background: rgba(255, 252, 250, 0.88);
+  -webkit-backdrop-filter: saturate(150%) blur(10px);
+  backdrop-filter: saturate(150%) blur(10px);
+  border-bottom: 1px solid #f1e3e8;
+  box-shadow: 0 1px 12px rgba(176, 72, 110, 0.05);
+}
+
+.masthead__menu-item--lg a {
+  color: var(--global-masthead-link-color);
+
+  &:hover {
+    color: var(--cat-rose);
+  }
+}
+
+.visible-links a {
+  position: relative;
+
+  &:hover {
+    color: var(--cat-rose);
+  }
+}
+
+/* Section headings get a slim rose underline */
+.page__content h2 {
+  position: relative;
+  padding-bottom: 0.45em;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 3.2em;
+    height: 3px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #d988a5, #f2c3d4);
+  }
+}
+
+/* Inline code reads warmer */
+p > code,
+li > code {
+  background: var(--global-code-background-color);
+  border-color: var(--global-thead-color);
+  color: var(--global-code-text-color);
+}
+
+/* Avatar */
+.author__avatar {
+  img {
+    border-radius: 50%;
+    box-shadow: 0 8px 22px rgba(176, 72, 110, 0.18);
+    -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      -webkit-transform: scale(1.03);
+      transform: scale(1.03);
+      box-shadow: 0 12px 28px rgba(176, 72, 110, 0.24);
+    }
+
+    @include breakpoint($large) {
+      border: 2px solid #fff;
+    }
+  }
+}
+
+.sidebar .author__name {
+  font-size: $type-size-4;
+  font-weight: 700;
+  color: #3d2b34;
+}
+
+.sidebar .author__bio {
+  color: var(--global-text-color-light);
+}
+
+.author__urls a {
+  border-radius: 6px;
+  padding-left: 0;
+  padding-right: 0.3em;
+  -webkit-transition: color 0.18s ease, background 0.18s ease;
+  transition: color 0.18s ease, background 0.18s ease;
+
+  &:hover {
+    background: rgba(247, 220, 227, 0.45);
+    text-decoration: none;
+    color: #8b3c5a;
+  }
+}
+
+.author__urls .icon-pad-right {
+  color: var(--cat-rose);
+}
+
+ul.social-icons li {
+  &:not(.author__desktop) {
+    margin-bottom: 0.2em;
+  }
+}
+
+/* Link lists in publication entries */
+.page__content li > a[href] {
+  color: var(--global-link-color);
+}
+
+/* Slightly softer buttons */
+.btn {
+  box-shadow: 0 2px 8px rgba(176, 72, 110, 0.12);
+}
+
+/* Horizontal rules feel lighter */
+hr {
+  border-top: 1px solid #f3e7eb;
+}
