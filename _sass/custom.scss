@@ -1,39 +1,38 @@
 /* ==========================================================================
-   Custom politeness for Yuchen Shao's homepage
+   Custom neutral styling for Yuchen Shao's homepage
    Overrides the default academicpages theme without changing the template.
    ========================================================================== */
 
 :root {
-  --global-base-color: #b0486e;
-  --global-bg-color: #fffcfa;
-  --global-border-color: #f1e3e8;
-  --global-code-background-color: #fbf2f5;
-  --global-code-text-color: #5d4a52;
-  --global-link-color: #b0486e;
-  --global-link-color-hover: #8b3c5a;
-  --global-link-color-visited: #a56a7e;
-  --global-masthead-link-color: #5d4a52;
-  --global-masthead-link-color-hover: #b0486e;
-  --global-text-color: #40363c;
-  --global-text-color-light: #8c7c83;
-  --global-thead-color: #f7ebef;
+  --global-base-color: #5c5c5c;
+  --global-bg-color: #ffffff;
+  --global-border-color: #e7e7e7;
+  --global-code-background-color: #f5f5f5;
+  --global-code-text-color: #484848;
+  --global-link-color: #484848;
+  --global-link-color-hover: #1c1c1c;
+  --global-link-color-visited: #6c6c6c;
+  --global-masthead-link-color: #484848;
+  --global-masthead-link-color-hover: #141414;
+  --global-text-color: #3c3c3c;
+  --global-text-color-light: #858585;
+  --global-thead-color: #ececec;
 
-  --cat-rose: #d988a5;
-  --cat-rose-soft: #f7dce3;
-  --cat-cream: #fff7f3;
+  --cat-accent: #9b9b9b;
+  --cat-accent-soft: #eeeeee;
 }
 
 ::selection {
-  background: #f7dce3;
-  color: #6d344a;
+  background: #e1e1e1;
+  color: #222222;
 }
 
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background:
-    radial-gradient(1200px 500px at 85% -10%, rgba(247, 220, 227, 0.35), transparent 60%),
-    radial-gradient(900px 420px at -10% 0%, rgba(255, 241, 235, 0.55), transparent 55%),
+    radial-gradient(1100px 420px at 90% -8%, rgba(0, 0, 0, 0.035), transparent 60%),
+    radial-gradient(900px 380px at -8% 0%, rgba(0, 0, 0, 0.025), transparent 55%),
     var(--global-bg-color);
 }
 
@@ -47,20 +46,20 @@ a {
   transition: color 0.18s ease, border-color 0.18s ease;
 }
 
-/* Masthead: translucent and friendly */
+/* Masthead: translucent and quiet */
 .masthead {
-  background: rgba(255, 252, 250, 0.88);
-  -webkit-backdrop-filter: saturate(150%) blur(10px);
-  backdrop-filter: saturate(150%) blur(10px);
-  border-bottom: 1px solid #f1e3e8;
-  box-shadow: 0 1px 12px rgba(176, 72, 110, 0.05);
+  background: rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: saturate(120%) blur(10px);
+  backdrop-filter: saturate(120%) blur(10px);
+  border-bottom: 1px solid #ececec;
+  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.04);
 }
 
 .masthead__menu-item--lg a {
   color: var(--global-masthead-link-color);
 
   &:hover {
-    color: var(--cat-rose);
+    color: #777777;
   }
 }
 
@@ -68,11 +67,11 @@ a {
   position: relative;
 
   &:hover {
-    color: var(--cat-rose);
+    color: #777777;
   }
 }
 
-/* Section headings get a slim rose underline */
+/* Section headings get a subtle gray underline */
 .page__content h2 {
   position: relative;
   padding-bottom: 0.45em;
@@ -86,11 +85,11 @@ a {
     width: 3.2em;
     height: 3px;
     border-radius: 3px;
-    background: linear-gradient(90deg, #d988a5, #f2c3d4);
+    background: linear-gradient(90deg, #9b9b9b, #dcdcdc);
   }
 }
 
-/* Inline code reads warmer */
+/* Inline code */
 p > code,
 li > code {
   background: var(--global-code-background-color);
@@ -102,18 +101,18 @@ li > code {
 .author__avatar {
   img {
     border-radius: 50%;
-    box-shadow: 0 8px 22px rgba(176, 72, 110, 0.18);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
     -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 
     &:hover {
       -webkit-transform: scale(1.03);
       transform: scale(1.03);
-      box-shadow: 0 12px 28px rgba(176, 72, 110, 0.24);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
     }
 
     @include breakpoint($large) {
-      border: 2px solid #fff;
+      border: 2px solid #ffffff;
     }
   }
 }
@@ -121,7 +120,7 @@ li > code {
 .sidebar .author__name {
   font-size: $type-size-4;
   font-weight: 700;
-  color: #3d2b34;
+  color: #2f2f2f;
 }
 
 .sidebar .author__bio {
@@ -136,14 +135,14 @@ li > code {
   transition: color 0.18s ease, background 0.18s ease;
 
   &:hover {
-    background: rgba(247, 220, 227, 0.45);
+    background: #f0f0f0;
     text-decoration: none;
-    color: #8b3c5a;
+    color: #1c1c1c;
   }
 }
 
 .author__urls .icon-pad-right {
-  color: var(--cat-rose);
+  color: var(--cat-accent);
 }
 
 ul.social-icons li {
@@ -157,12 +156,12 @@ ul.social-icons li {
   color: var(--global-link-color);
 }
 
-/* Slightly softer buttons */
+/* Softer buttons */
 .btn {
-  box-shadow: 0 2px 8px rgba(176, 72, 110, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Horizontal rules feel lighter */
+/* Horizontal rules */
 hr {
-  border-top: 1px solid #f3e7eb;
+  border-top: 1px solid #eeeeee;
 }
