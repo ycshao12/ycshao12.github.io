@@ -1,32 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f2f2f2"/>
-      <stop offset="1" stop-color="#dddddd"/>
-    </linearGradient>
     <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c9c9c9"/>
-      <stop offset="1" stop-color="#aeaeae"/>
+      <stop offset="0" stop-color="#9c8bdb"/>
+      <stop offset="1" stop-color="#7e6acb"/>
     </linearGradient>
   </defs>
-  <rect width="256" height="256" rx="58" fill="#e9e9e9"/>
-  <circle cx="128" cy="141" r="82" fill="#fafafa"/>
+  <rect width="256" height="256" rx="58" fill="#e6ddfb"/>
+  <circle cx="128" cy="141" r="82" fill="#f8f5fd"/>
   <path d="M62 98 L54 38 L96 58 Q92 82 62 98 Z" fill="url(#ear)"/>
   <path d="M194 98 L202 38 L160 58 Q164 82 194 98 Z" fill="url(#ear)"/>
-  <path d="M62 98 Q62 74 86 64 Q106 57 128 57 Q150 57 170 64 Q194 74 194 98 Q194 102 62 102 Z" fill="#e2e2e2"/>
-  <path d="M76 94 L110 82 Q118 79 126 82 L180 94 Q164 74 128 74 Q92 74 76 94 Z" fill="#fafafa"/>
-  <path d="M62 98 Q78 118 128 121 Q178 117 194 98 Q194 125 172 140 Q150 154 128 154 Q106 154 84 140 Q62 125 62 98 Z" fill="#fafafa"/>
-  <circle cx="92" cy="112" r="10.5" fill="#3f3f3f"/>
-  <circle cx="164" cy="112" r="10.5" fill="#3f3f3f"/>
+  <path d="M62 98 Q62 74 86 64 Q106 57 128 57 Q150 57 170 64 Q194 74 194 98 Q194 102 62 102 Z" fill="#cbbcf2"/>
+  <path d="M76 94 L110 82 Q118 79 126 82 L180 94 Q164 74 128 74 Q92 74 76 94 Z" fill="#f8f5fd"/>
+  <path d="M62 98 Q78 118 128 121 Q178 117 194 98 Q194 125 172 140 Q150 154 128 154 Q106 154 84 140 Q62 125 62 98 Z" fill="#f8f5fd"/>
+  <circle cx="92" cy="112" r="10.5" fill="#43356b"/>
+  <circle cx="164" cy="112" r="10.5" fill="#43356b"/>
   <circle cx="95" cy="108.5" r="3.2" fill="#ffffff"/>
   <circle cx="167" cy="108.5" r="3.2" fill="#ffffff"/>
-  <path d="M113 126 Q122 133 131 127" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="97" cy="133" r="6" fill="#d9d9d9" opacity="0.65"/>
-  <circle cx="159" cy="133" r="6" fill="#d9d9d9" opacity="0.65"/>
-  <path d="M122 139 Q128 135 134 139" fill="none" stroke="#9a9a9a" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M128 148 Q128 152 126 154" fill="none" stroke="#c0c0c0" stroke-width="3" stroke-linecap="round"/>
-  <path d="M128 154 Q132 151 136 153" fill="none" stroke="#c0c0c0" stroke-width="3" stroke-linecap="round"/>
-  <path d="M128 154 Q124 151 120 153" fill="none" stroke="#c0c0c0" stroke-width="3" stroke-linecap="round"/>
-  <path d="M70 42 Q58 48 54 42" fill="none" stroke="#d2d2d2" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M186 42 Q198 48 202 42" fill="none" stroke="#d2d2d2" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M113 126 Q122 133 131 127" fill="none" stroke="#8d79c9" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="97" cy="133" r="6" fill="#d5c9f0" opacity="0.75"/>
+  <circle cx="159" cy="133" r="6" fill="#d5c9f0" opacity="0.75"/>
+  <path d="M122 139 Q128 135 134 139" fill="none" stroke="#8d79c9" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M128 148 Q128 152 126 154" fill="none" stroke="#b4a5df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M128 154 Q132 151 136 153" fill="none" stroke="#b4a5df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M128 154 Q124 151 120 153" fill="none" stroke="#b4a5df" stroke-width="3" stroke-linecap="round"/>
+  <path d="M70 42 Q58 48 54 42" fill="none" stroke="#b09ede" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M186 42 Q198 48 202 42" fill="none" stroke="#b09ede" stroke-width="2.5" stroke-linecap="round"/>
 </svg>

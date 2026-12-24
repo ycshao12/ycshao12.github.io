@@ -1,13 +1,13 @@
 {
-	"name": "Yuchen Shao - gray cartoon cat",
+	"name": "Yuchen Shao - purple cartoon cat",
 	"icons": [
 		{
-			"src": "/images/favicon-192x192.png",
+			"src": "/images/favicon-192x192.png?v=purple-cat",
 			"sizes": "192x192",
 			"type": "image/png"
 		},
 		{
-			"src": "/images/favicon-512x512.png",
+			"src": "/images/favicon-512x512.png?v=purple-cat",
 			"sizes": "512x512",
 			"type": "image/png"
 		}

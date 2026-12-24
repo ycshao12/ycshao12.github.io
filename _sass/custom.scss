@@ -1,38 +1,39 @@
 /* ==========================================================================
-   Custom neutral styling for Yuchen Shao's homepage
+   Custom refined purple styling for Yuchen Shao's homepage
    Overrides the default academicpages theme without changing the template.
    ========================================================================== */
 
 :root {
-  --global-base-color: #5c5c5c;
-  --global-bg-color: #ffffff;
-  --global-border-color: #e7e7e7;
-  --global-code-background-color: #f5f5f5;
-  --global-code-text-color: #484848;
-  --global-link-color: #484848;
-  --global-link-color-hover: #1c1c1c;
-  --global-link-color-visited: #6c6c6c;
-  --global-masthead-link-color: #484848;
-  --global-masthead-link-color-hover: #141414;
-  --global-text-color: #3c3c3c;
-  --global-text-color-light: #858585;
-  --global-thead-color: #ececec;
+  --global-base-color: #7c6bb5;
+  --global-bg-color: #fcfbfe;
+  --global-border-color: #e9e4f2;
+  --global-code-background-color: #f5f2fb;
+  --global-code-text-color: #4a4358;
+  --global-link-color: #6352a4;
+  --global-link-color-hover: #473a86;
+  --global-link-color-visited: #7e73ab;
+  --global-masthead-link-color: #4a4358;
+  --global-masthead-link-color-hover: #6352a4;
+  --global-text-color: #3b3247;
+  --global-text-color-light: #8d86a0;
+  --global-thead-color: #eee9f7;
 
-  --cat-accent: #9b9b9b;
-  --cat-accent-soft: #eeeeee;
+  --cat-accent: #7c6bb5;
+  --cat-accent-deep: #5d4b9e;
+  --cat-accent-soft: #ece6f8;
 }
 
 ::selection {
-  background: #e1e1e1;
-  color: #222222;
+  background: #e8e0f7;
+  color: #443467;
 }
 
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background:
-    radial-gradient(1100px 420px at 90% -8%, rgba(0, 0, 0, 0.035), transparent 60%),
-    radial-gradient(900px 380px at -8% 0%, rgba(0, 0, 0, 0.025), transparent 55%),
+    radial-gradient(1100px 420px at 90% -8%, rgba(124, 107, 181, 0.09), transparent 60%),
+    radial-gradient(900px 380px at -8% 0%, rgba(109, 92, 158, 0.06), transparent 55%),
     var(--global-bg-color);
 }
 
@@ -46,20 +47,20 @@ a {
   transition: color 0.18s ease, border-color 0.18s ease;
 }
 
-/* Masthead: translucent and quiet */
+/* Masthead: translucent and calm */
 .masthead {
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(252, 251, 254, 0.9);
   -webkit-backdrop-filter: saturate(120%) blur(10px);
   backdrop-filter: saturate(120%) blur(10px);
-  border-bottom: 1px solid #ececec;
-  box-shadow: 0 1px 10px rgba(0, 0, 0, 0.04);
+  border-bottom: 1px solid #e9e4f2;
+  box-shadow: 0 1px 10px rgba(93, 75, 158, 0.05);
 }
 
 .masthead__menu-item--lg a {
   color: var(--global-masthead-link-color);
 
   &:hover {
-    color: #777777;
+    color: var(--cat-accent-deep);
   }
 }
 
@@ -67,11 +68,11 @@ a {
   position: relative;
 
   &:hover {
-    color: #777777;
+    color: var(--cat-accent-deep);
   }
 }
 
-/* Section headings get a subtle gray underline */
+/* Section headings get a restrained violet underline */
 .page__content h2 {
   position: relative;
   padding-bottom: 0.45em;
@@ -85,7 +86,7 @@ a {
     width: 3.2em;
     height: 3px;
     border-radius: 3px;
-    background: linear-gradient(90deg, #9b9b9b, #dcdcdc);
+    background: linear-gradient(90deg, #7c6bb5, #cbc0ee);
   }
 }
 
@@ -97,18 +98,24 @@ li > code {
   color: var(--global-code-text-color);
 }
 
+/* Highlight Yuchen Shao's name in publication author lists */
+.page__content strong .pub-name,
+.page__content .pub-name {
+  color: #6a4fb8;
+}
+
 /* Avatar */
 .author__avatar {
   img {
     border-radius: 50%;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+    box-shadow: 0 8px 22px rgba(93, 75, 158, 0.16);
     -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 
     &:hover {
       -webkit-transform: scale(1.03);
       transform: scale(1.03);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+      box-shadow: 0 12px 28px rgba(93, 75, 158, 0.22);
     }
 
     @include breakpoint($large) {
@@ -120,7 +127,7 @@ li > code {
 .sidebar .author__name {
   font-size: $type-size-4;
   font-weight: 700;
-  color: #2f2f2f;
+  color: #312a45;
 }
 
 .sidebar .author__bio {
@@ -135,9 +142,9 @@ li > code {
   transition: color 0.18s ease, background 0.18s ease;
 
   &:hover {
-    background: #f0f0f0;
+    background: rgba(236, 230, 248, 0.7);
     text-decoration: none;
-    color: #1c1c1c;
+    color: #473a86;
   }
 }
 
@@ -158,10 +165,10 @@ ul.social-icons li {
 
 /* Softer buttons */
 .btn {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(93, 75, 158, 0.1);
 }
 
 /* Horizontal rules */
 hr {
-  border-top: 1px solid #eeeeee;
+  border-top: 1px solid #eeeaf6;
 }
