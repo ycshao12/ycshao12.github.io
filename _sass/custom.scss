@@ -260,6 +260,15 @@ hr {
 }
 
 /* News list */
+.news-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 0.35em;
+  }
+}
+
 .news-date {
   font-weight: 600;
   color: var(--ml-heading);
