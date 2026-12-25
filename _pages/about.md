@@ -41,7 +41,7 @@ My research centers on software engineering for AI and AI security. I study what
   <div class="pub-card__body">
     <div class="pub-title">Datura: Progressive Red Teaming Testing for Tool Invocation Chain in LLM Agents</div>
     <div class="pub-authors"><span class="pub-name">Yuchen Shao</span>, Ziqun Bao, Yuheng Huang, Yuling Shi, Mingyu Weng, Yiwen Sun, Long Yang, Lei Ma, Ting Su, Chengcheng Wan*</div>
-    <div class="pub-note">Awarded Artifact Available, Functional and Reusable Badges at ISSTA 2026 Artifact Evaluation</div>
+    <div class="pub-note">🥇 Awarded Artifact Available, Functional and Reusable Badges at ISSTA 2026 Artifact Evaluation</div>
     <div class="pub-venue">International Symposium on Software Testing and Analysis (ISSTA 2026)</div>
     <div class="pub-summary">We propose Datura, a progressive red-teaming approach to systematically stress the tool-invocation chains of LLM agents, exposing multi-step failures that single-step testing tends to miss.</div>
   </div>
@@ -95,8 +95,8 @@ My research centers on software engineering for AI and AI security. I study what
   <div class="pub-card__body">
     <div class="pub-title">Are LLMs Correctly Integrated into Software Systems?</div>
     <div class="pub-authors"><span class="pub-name">Yuchen Shao</span>, Yuheng Huang, Jiawei Shen, Lei Ma, Ting Su, Chengcheng Wan*</div>
-    <div class="pub-note">Awarded ACM Artifacts Available Badge at ICSE 2025 Artifact Evaluation</div>
-    <div class="pub-note">Awarded the 2025 Youth Outstanding Paper Award by the Shanghai Association for Artificial Intelligence</div>
+    <div class="pub-note">🥇 Awarded the ACM Artifacts Available Badge at ICSE 2025 Artifact Evaluation</div>
+    <div class="pub-note">🥇 Awarded the 2025 Youth Outstanding Paper Award by the Shanghai Association for Artificial Intelligence</div>
     <div class="pub-venue">International Conference on Software Engineering (ICSE 2025)</div>
     <div class="pub-summary">We systematically study 100 open-source applications that integrate LLMs with RAG support and identify 18 defect patterns; 77% of the applications contain more than three types of integration defects. We provide systematic guidelines and an open-source defect library, Hydrangea.</div>
     <div class="pub-links"><a href="https://arxiv.org/abs/2407.05138">Paper</a> &middot; <a href="https://github.com/ecnusse/Hydrangea">Artifact</a></div>
