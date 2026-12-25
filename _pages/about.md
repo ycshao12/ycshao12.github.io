@@ -44,6 +44,31 @@ My research centers on software engineering for AI and AI security. I study what
 </ul>
 
 ## Publications
+<h3 class="pub-year">Preprints</h3>
+<div class="pub-item">
+  <div class="pub-title">Understanding Tool-Mediated Interaction Failures in Agentic GUI Software: An Empirical Study</div>
+  <div class="pub-authors"><span class="pub-name">Yuchen Shao</span>, Wenjing Liu, Yuheng Huang, Mengqian Xu, Ziqun Bao, Long Yang, Lei Ma, Ting Su, Chengcheng Wan*</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2610.31698">arXiv:2610.31698</a></div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-title">Dittany: Contribution-Guided Repair Framework for MAS Applications</div>
+  <div class="pub-authors">Hanqi Sun, <span class="pub-name">Yuchen Shao</span>, Hanyi Si, Beibei Xu, Lisheng Wang, Chengcheng Wan*</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2610.42144">arXiv:2610.42144</a></div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-title">CheckerBench: Can Long-Horizon Agents Synthesize Static-Analysis Checkers?</div>
+  <div class="pub-authors">Hang He, Li Wang, Hao Chen, <span class="pub-name">Yuchen Shao</span>, Yuling Shi, Lisheng Wang, Peiyang Liu, Goose Lin, Zaiyuan Wang, Haiying Sun, Ting Su, Chengcheng Wan*</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2610.07557">arXiv:2610.07557</a></div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-title">OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction</div>
+  <div class="pub-authors">Xiangyu Zeng, Yuandong Yang, Zhiqiu Zhang, Yuhan Zhu, Xinhao Li, Qingyi Si, Dingyu Yao, Changlian Ma, Haoran Chen, Xinyu Chen, Yansong Shi, Junhao Zhou, Yifei Li, Jun Zhang, Chuanyu Qin, Chenxu Yang, Xinlei Yu, Kun Ouyang, <span class="pub-name">Yuchen Shao</span>, Qianshan Wei, Changhai Zhou, Jun Gao, Jiaqi Wang, Limin Wang*</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2610.01762">arXiv:2610.01762</a></div>
+</div>
+
 <h3 class="pub-year">2027</h3>
 <div class="pub-item">
   <div class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</div>
