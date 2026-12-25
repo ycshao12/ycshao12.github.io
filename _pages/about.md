@@ -64,7 +64,7 @@ My research centers on software engineering for AI and AI security. I study what
   <div class="pub-title">Understanding the Fundamental Design Decisions of Retrieval-Augmented Generation Systems</div>
   <div class="pub-authors">Shengming Zhao, <span class="pub-name">Yuchen Shao</span>, Yuheng Huang, Jiayang Song, Zhijie Wang, Chengcheng Wan*, Lei Ma*</div>
   <div class="pub-venue">ACM Transactions on Software Engineering and Methodology (TOSEM 2026)</div>
-  <div class="pub-links">[Paper](https://arxiv.org/abs/2411.19463v2)</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2411.19463v2">Paper</a></div>
 </div>
 
 <div class="pub-item">
@@ -77,7 +77,7 @@ My research centers on software engineering for AI and AI security. I study what
   <div class="pub-title">Understanding, Detecting, and Repairing Real-World In-Context-Learning-Based Text-to-SQL Errors</div>
   <div class="pub-authors">Jiawei Shen, Chengcheng Wan*, Ruoyi Qiao, Jiazhen Zou, Hang Xu, <span class="pub-name">Yuchen Shao</span>, Yueling Zhang, Weikai Miao, Geguang Pu*</div>
   <div class="pub-venue">The ACM International Conference on the Foundations of Software Engineering (FSE 2026)</div>
-  <div class="pub-links">[Paper](https://arxiv.org/abs/2501.09310)</div>
+  <div class="pub-links"><a href="https://arxiv.org/abs/2501.09310">Paper</a></div>
 </div>
 
 <div class="pub-item">
@@ -87,7 +87,7 @@ My research centers on software engineering for AI and AI security. I study what
 </div>
 
 <h3 class="pub-year">2025</h3>
-<div class="pub-card">
+<div class="pub-card pub-card--compact">
   <div class="pub-card__media">
     <img src="/images/pub-hydrangea.png" alt="Hydrangea teaser" loading="lazy"/>
     <span class="pub-badge">ICSE</span>
@@ -99,7 +99,7 @@ My research centers on software engineering for AI and AI security. I study what
     <div class="pub-note">Awarded the 2025 Youth Outstanding Paper Award by the Shanghai Association for Artificial Intelligence</div>
     <div class="pub-venue">International Conference on Software Engineering (ICSE 2025)</div>
     <div class="pub-summary">We systematically study 100 open-source applications that integrate LLMs with RAG support and identify 18 defect patterns; 77% of the applications contain more than three types of integration defects. We provide systematic guidelines and an open-source defect library, Hydrangea.</div>
-    <div class="pub-links">[Paper](https://arxiv.org/abs/2407.05138) &middot; [Artifact](https://github.com/ecnusse/Hydrangea)</div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2407.05138">Paper</a> &middot; <a href="https://github.com/ecnusse/Hydrangea">Artifact</a></div>
   </div>
 </div>
 
