@@ -37,11 +37,10 @@ My research centers on software engineering for AI and AI security. I study what
   <li>📝 <span class="news-date">Feb 2026</span> Serving as a conference reviewer for <strong>WWW 2026</strong>.</li>
   <li>📄 <span class="news-date">Jan 2026</span> Our paper <strong>Comfrey</strong> was accepted by <strong>ICSE 2026</strong>.</li>
   <li>📄 <span class="news-date">Jan 2026</span> Our paper on detecting LLM jailbreaks via attention divergence was accepted by <strong>WWW 2026</strong>.</li>
-  <li>📄 <span class="news-date">2025</span> One misintegration case identified in our defect library Hydrangea has been officially assigned <a href="https://www.cve.org/CVERecord?id=CVE-2025-45150">CVE-2025-45150</a>.</li>
+  <li>🏆 <span class="news-date">Dec 2025</span> CCF Research Achievement Prototype System Competition Outstanding Award.</li>
   <li>🥇 <span class="news-date">2025</span> Our paper <strong>Are LLMs Correctly Integrated into Software Systems?</strong> received the Youth Outstanding Paper Award from the Shanghai Association for Artificial Intelligence.</li>
-  <li>🏆 <span class="news-date">2025</span> CCF Research Achievement Prototype System Competition Outstanding Award.</li>
-  <li>🎤 <span class="news-date">May 2025</span> Presented "Are LLMs Correctly Integrated into Software Systems?" at ICSE '25.</li>
-  <li>📄 <span class="news-date">May 2025</span> Our paper <strong>Are LLMs Correctly Integrated into Software Systems?</strong> was accepted by <strong>ICSE 2025</strong>.</li>
+  <li>📄 <span class="news-date">Aug 2025</span> One misintegration case identified in our defect library Hydrangea has been officially assigned <a href="https://www.cve.org/CVERecord?id=CVE-2025-45150">CVE-2025-45150</a>.</li>
+  <li>📄 <span class="news-date">Jan 2025</span> Our paper <strong>Are LLMs Correctly Integrated into Software Systems?</strong> was accepted by <strong>ICSE 2025</strong>.</li>
 </ul>
 
 ## Publications
