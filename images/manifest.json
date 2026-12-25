@@ -1,13 +1,13 @@
 {
-	"name": "Yuchen Shao - cat emoji",
+	"name": "Yuchen Shao - cat",
 	"icons": [
 		{
-			"src": "/images/favicon-192x192.png?v=emoji-cat",
+			"src": "/images/favicon-192x192.png?v=cat-png",
 			"sizes": "192x192",
 			"type": "image/png"
 		},
 		{
-			"src": "/images/favicon-512x512.png?v=emoji-cat",
+			"src": "/images/favicon-512x512.png?v=cat-png",
 			"sizes": "512x512",
 			"type": "image/png"
 		}
