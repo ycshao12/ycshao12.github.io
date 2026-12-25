@@ -11,7 +11,7 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 
 ## Research Interests
 
-My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. Much of my work combines empirical studies of real-world systems with automated techniques for detecting and preventing failures.
+My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. In the longer term, I aim to help developers build AI systems that are reliable and trustworthy by design.
 
 ## Publications
 <h3 class="pub-year">2027</h3>
