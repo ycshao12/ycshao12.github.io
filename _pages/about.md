@@ -23,7 +23,7 @@ My research centers on software engineering for AI and AI security. I study what
 ## News
 <ul class="news-list">
   <li>📄 <span class="news-date">Dec 2026</span> Our paper on harmful SFT traces in LLM checkpoint updates was accepted by <strong>ICLR 2027</strong>.</li>
-  <li>📄 <span class="news-date">Dec 2026</span> Our paper on an efficient lightweight multi-modal storage format was accepted by <strong>IEEE Transactions on Computers (TC)</strong>.</li>
+  <li>📄 <span class="news-date">Dec 2026</span> Our paper on an efficient lightweight multi-modal storage format was accepted by <strong>TC</strong>.</li>
   <li>🎓 <span class="news-date">Oct 2026</span> Awarded the <strong>National Scholarship</strong>.</li>
   <li>📝 <span class="news-date">Oct 2026</span> Serving as a journal reviewer for <strong>TOSEM 2026</strong>.</li>
   <li>🥇 <span class="news-date">Aug 2026</span> Our paper <strong>Datura</strong> received the Artifact Available, Functional and Reusable badges.</li>
