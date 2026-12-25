@@ -256,6 +256,11 @@ hr {
   color: var(--ml-heading);
   font-size: 1.35em;
   text-align: left;
+
+  &:first-of-type {
+    border-top: none;
+    padding-top: 0;
+  }
 }
 
 .pub-item {
@@ -347,17 +352,10 @@ hr {
   }
 }
 
-/* Compact first-author card for vertical teaser figures (e.g. Hydrangea) */
-.pub-card--compact {
-  flex-direction: row;
-  align-items: flex-start;
-
+/* Slightly smaller teaser figure, kept above the text */
+.pub-card--narrow {
   .pub-card__media {
-    flex: 0 0 34%;
-    max-width: 34%;
-  }
-
-  .pub-card__body {
-    flex: 1 1 auto;
+    align-self: flex-start;
+    max-width: 60%;
   }
 }

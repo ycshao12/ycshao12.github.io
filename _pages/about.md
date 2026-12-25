@@ -87,7 +87,7 @@ My research centers on software engineering for AI and AI security. I study what
 </div>
 
 <h3 class="pub-year">2025</h3>
-<div class="pub-card pub-card--compact">
+<div class="pub-card pub-card--narrow">
   <div class="pub-card__media">
     <img src="/images/pub-hydrangea.png" alt="Hydrangea teaser" loading="lazy"/>
     <span class="pub-badge">ICSE</span>
