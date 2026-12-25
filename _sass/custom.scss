@@ -144,8 +144,8 @@ li > code {
 
 /* Publication entries */
 .page__content .pub-title {
-  font-weight: 600;
-  color: #222222;
+  font-weight: 700;
+  color: var(--ml-heading);
 }
 
 .page__content .pub-name {
@@ -163,8 +163,8 @@ li > code {
 }
 
 .page__content .pub-venue {
-  font-weight: 400;
-  color: #444444;
+  font-weight: 700;
+  color: var(--ml-heading);
 }
 
 .page__content .pub-links {
