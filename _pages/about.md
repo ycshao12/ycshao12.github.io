@@ -9,6 +9,8 @@ redirect_from:
 
 I am a fourth-year Ph.D. student at the Software Engineering Institute of [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and the [Shanghai Innovation Institute](https://www.sii.edu.cn/) (SII), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). I am currently a visiting student at the [Test Lab](https://nus-test.github.io/people/) of the National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
 
+Call me Yuchen, or "Shaw" if that is easier - my surname Shao (邵) sounds a lot like it. *Chen* (辰) in my given name is the dragon of the Chinese zodiac. When I am not doing research, I am usually learning languages (French, B1), travelling, or reading history.
+
 ## Research Interests
 
 My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. In the longer term, I aim to help developers build AI systems that are reliable and trustworthy by design.
