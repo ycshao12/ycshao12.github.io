@@ -248,6 +248,16 @@ hr {
   border-top: 1px solid var(--ml-border);
 }
 
+/* Contact invitation under the intro */
+.contact-note {
+  color: #b3261e;
+
+  a {
+    color: #b3261e;
+    text-decoration: underline;
+  }
+}
+
 /* Publication presentation */
 .pub-year {
   margin: 1.75em 0 0.9em;

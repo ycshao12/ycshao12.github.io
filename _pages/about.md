@@ -11,6 +11,8 @@ I am a fourth-year Ph.D. student at [ECNU SA Labs](https://github.com/ecnusse), 
 
 My full name is 邵语辰 (Shào Yǔchén), say it like "shaw yoo-chun." The 辰 is the loong 🐲 of the Chinese zodiac, my zodiac sign. Outside the lab, you'll most likely find me learning languages (French at B1, plus some Spanish), travelling, or escaping into films, musicals, and history.
 
+<span class="contact-note">I'm always happy to chat about my research or potential collaborations — feel free to reach out at [ycshao@stu.ecnu.edu.cn](mailto:ycshao@stu.ecnu.edu.cn).</span>
+
 ## Research Interests
 
 My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. In the longer term, I aim to help developers build AI systems that are reliable and trustworthy by design.
