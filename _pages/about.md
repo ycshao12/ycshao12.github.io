@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a fourth-year Ph.D. student at the Software Engineering Institute of [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and the [Shanghai Innovation Institute](https://www.sii.edu.cn/) (SII), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). I am currently a visiting student at the [Test Lab](https://nus-test.github.io/people/) of the National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
+I am a fourth-year Ph.D. student at the Software Engineering Institute of [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and the [Shanghai Innovation Institute](https://www.sii.edu.cn/) (SII), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). I am also affiliated with [ECNU SA Labs](https://github.com/ecnu-sa-labs/ecnu-sa-labs/tree/master). I am currently a visiting student at the [Test Lab](https://nus-test.github.io/people/) of the National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
 
 Call me Yuchen, or "Shaw" if that is easier, since my surname Shao (邵) sounds a lot like it. *Chen* (辰) in my given name is the dragon of the Chinese zodiac. When I am not doing research, I am usually learning languages (French, B1), travelling, or reading history.
 
