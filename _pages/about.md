@@ -9,9 +9,9 @@ redirect_from:
 
 Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering Institute, [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and [Shanghai Innovation Institute](https://www.sii.edu.cn/) (SII), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). She is currently a visiting student at the [Test Lab](https://nus-test.github.io/people/), National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
 
-## Research Interest
-- SE for AI
-- LLM Security
+## Research Interests
+
+My research lies in software engineering for AI and LLM security. As LLMs move from standalone models into complex systems that combine retrieval, tools, and surrounding infrastructure, failures increasingly stem from how these components are integrated rather than from model capability alone. My first-author work examines this problem from three complementary angles: a systematic study of 100 real-world RAG applications that identifies 18 recurring integration defect patterns and releases the open-source defect library Hydrangea (ICSE 2025); Comfrey (ICSE 2026), a run-time approach that detects and mitigates integration failures in LLM-enabled software as they occur; and Datura (ISSTA 2026), a progressive red-teaming method that stresses tool-invocation chains in LLM agents to expose multi-step failures missed by single-step testing. My long-term goal is to advance, from a software-engineering perspective, a principled understanding of how AI systems fail and, ultimately, to enable the construction of more trustworthy AI.
 
 ## Publications
 <h3 class="pub-year">2027</h3>
