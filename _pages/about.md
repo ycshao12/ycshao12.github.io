@@ -30,7 +30,7 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 <h3 class="pub-year">2026</h3>
 <div class="pub-card">
   <div class="pub-card__media">
-    <img src="/images/pub-datura.svg" alt="Datura teaser" loading="lazy"/>
+    <img src="/images/pub-datura.png" alt="Datura teaser" loading="lazy"/>
     <span class="pub-badge">ISSTA</span>
   </div>
   <div class="pub-card__body">
@@ -44,7 +44,7 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 
 <div class="pub-card">
   <div class="pub-card__media">
-    <img src="/images/pub-comfrey.svg" alt="Comfrey teaser" loading="lazy"/>
+    <img src="/images/pub-comfrey.png" alt="Comfrey teaser" loading="lazy"/>
     <span class="pub-badge">ICSE</span>
   </div>
   <div class="pub-card__body">
@@ -84,7 +84,7 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 <h3 class="pub-year">2025</h3>
 <div class="pub-card">
   <div class="pub-card__media">
-    <img src="/images/pub-hydrangea.svg" alt="Hydrangea teaser" loading="lazy"/>
+    <img src="/images/pub-hydrangea.png" alt="Hydrangea teaser" loading="lazy"/>
     <span class="pub-badge">ICSE</span>
   </div>
   <div class="pub-card__body">

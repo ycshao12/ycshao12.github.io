@@ -283,8 +283,9 @@ hr {
 
 .pub-card {
   display: flex;
+  flex-direction: column;
   gap: 1.1rem;
-  align-items: flex-start;
+  align-items: stretch;
   margin: 0 0 1.4em;
   padding: 0.9rem;
   border: 1px solid #e8eef5;
@@ -294,8 +295,8 @@ hr {
 
   .pub-card__media {
     position: relative;
-    flex: 0 0 180px;
-    max-width: 180px;
+    width: 100%;
+    max-width: 100%;
 
     img {
       display: block;
@@ -303,6 +304,7 @@ hr {
       height: auto;
       border: 1px solid var(--ml-border);
       border-radius: 6px;
+      background: #ffffff;
     }
 
     .pub-badge {
@@ -341,18 +343,6 @@ hr {
 
     .pub-links {
       font-weight: 400;
-    }
-  }
-}
-
-@media (max-width: 768px) {
-  .pub-card {
-    flex-direction: column;
-
-    .pub-card__media {
-      flex: 0 0 auto;
-      max-width: 100%;
-      width: 100%;
     }
   }
 }
