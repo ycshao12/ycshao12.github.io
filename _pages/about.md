@@ -21,7 +21,7 @@ My research centers on software engineering for AI and AI security. I study what
 </div>
 
 ## News
-- One misintegration case identified in our defect library Hydrangea has been officially and publicly assigned CVE-2025-45150.
+- <span class="news-date">Aug 2025</span> One misintegration case identified in our defect library Hydrangea has been officially assigned [CVE-2025-45150](https://www.cve.org/CVERecord?id=CVE-2025-45150). 🔒
 
 ## Publications
 <h3 class="pub-year">2027</h3>
