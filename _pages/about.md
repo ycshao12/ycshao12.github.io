@@ -21,7 +21,21 @@ My research centers on software engineering for AI and AI security. I study what
 </div>
 
 ## News
-- <span class="news-date">Aug 2025</span> One misintegration case identified in our defect library Hydrangea has been officially assigned [CVE-2025-45150](https://www.cve.org/CVERecord?id=CVE-2025-45150). 🔒
+- <span class="news-date">Feb 2026</span> Gave a talk on "From Empirical Study to Runtime Mitigation: Addressing Integration Failures in LLM-Enabled Software" at the NUS TEST Lab. <a href="https://nus-test.github.io/event/260211/">Link</a> 🎤
+- <span class="news-date">2026</span> Our paper <strong>Datura</strong> was accepted by <strong>ISSTA 2026</strong> and received the Artifact Available, Functional and Reusable badges. 🥇
+- <span class="news-date">2026</span> Our paper <strong>Comfrey</strong> was accepted by <strong>ICSE 2026</strong>. 📄
+- <span class="news-date">2026</span> Awarded the <strong>National Scholarship</strong>. 🎓
+- <span class="news-date">2026</span> Awarded the <strong>CSC Joint Ph.D. Student Scholarship</strong>. ✈️
+- <span class="news-date">2026</span> Third Prize in the 11th Innovation and Entrepreneurship Competition, East China Normal University. 🏅
+- <span class="news-date">2026</span> Serving as a conference reviewer for TOSEM 2026 and WWW 2026. 📝
+- <span class="news-date">Aug 2025</span> One misintegration case identified in our defect library Hydrangea has been officially assigned <a href="https://www.cve.org/CVERecord?id=CVE-2025-45150">CVE-2025-45150</a>. 🔒
+- <span class="news-date">May 2025</span> Presented "Are LLMs Correctly Integrated into Software Systems?" at ICSE '25. 🎤
+- <span class="news-date">2025</span> Our paper <strong>Are LLMs Correctly Integrated into Software Systems?</strong> was accepted by <strong>ICSE 2025</strong>, and received the ACM Artifacts Available Badge and the Youth Outstanding Paper Award from the Shanghai Association for Artificial Intelligence. 🥇
+- <span class="news-date">2025</span> CCF Research Achievement Prototype System Competition Outstanding Award. 🏆
+- <span class="news-date">2023</span> Outstanding Graduate Award, Shanghai. 🎓
+- <span class="news-date">2023</span> Teaching assistant for "Cloud Computing Technology" at ECNU. 📚
+- <span class="news-date">2022</span> Shanghai Municipal Scholarship. 🎓
+- <span class="news-date">2020</span> Outstanding Volunteer, Shanghai University. 💛
 
 ## Publications
 <h3 class="pub-year">2027</h3>
