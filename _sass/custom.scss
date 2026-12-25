@@ -151,6 +151,9 @@ li > code {
 .page__content .pub-name {
   color: var(--ml-heading);
   font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 
 .page__content .pub-note {
@@ -196,7 +199,14 @@ li > code {
 }
 
 .sidebar .author__bio {
+  font-family: "Crimson Pro", "Source Serif 4", "Songti SC", "STSong", Georgia, serif;
   color: var(--global-text-color-light);
+}
+
+.sidebar .author__urls,
+.sidebar .author__urls li,
+.sidebar .author__urls a {
+  font-family: "Crimson Pro", "Source Serif 4", "Songti SC", "STSong", Georgia, serif;
 }
 
 .author__urls a {
