@@ -63,12 +63,6 @@ My research centers on software engineering for AI and AI security. I study what
   <div class="pub-links"><a href="https://arxiv.org/abs/2610.07557">arXiv:2610.07557</a></div>
 </div>
 
-<div class="pub-item">
-  <div class="pub-title">OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction</div>
-  <div class="pub-authors">Xiangyu Zeng, Yuandong Yang, Zhiqiu Zhang, Yuhan Zhu, Xinhao Li, Qingyi Si, Dingyu Yao, Changlian Ma, Haoran Chen, Xinyu Chen, Yansong Shi, Junhao Zhou, Yifei Li, Jun Zhang, Chuanyu Qin, Chenxu Yang, Xinlei Yu, Kun Ouyang, <span class="pub-name">Yuchen Shao</span>, Qianshan Wei, Changhai Zhou, Jun Gao, Jiaqi Wang, Limin Wang*</div>
-  <div class="pub-links"><a href="https://arxiv.org/abs/2610.01762">arXiv:2610.01762</a></div>
-</div>
-
 <h3 class="pub-year">2027</h3>
 <div class="pub-item">
   <div class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</div>
