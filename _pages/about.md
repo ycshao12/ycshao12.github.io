@@ -15,7 +15,10 @@ My full name is 邵语辰 (Shào Yǔchén), say it like "shaw yoo-chun." The 辰
 
 My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. In the longer term, I aim to help developers build AI systems that are reliable and trustworthy by design.
 
-<span class="contact-note">I'm always happy to chat about my research or potential collaborations — feel free to reach out at [ycshao@stu.ecnu.edu.cn](mailto:ycshao@stu.ecnu.edu.cn).</span>
+<div class="contact-note">
+  <div>👋 I'm always happy to chat about my research or potential collaborations.</div>
+  <div>Feel free to reach out at [ycshao@stu.ecnu.edu.cn](mailto:ycshao@stu.ecnu.edu.cn).</div>
+</div>
 
 ## News
 - One misintegration case identified in our defect library Hydrangea has been officially and publicly assigned CVE-2025-45150.
