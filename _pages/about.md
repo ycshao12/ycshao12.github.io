@@ -9,6 +9,8 @@ redirect_from:
 
 I am a fourth-year Ph.D. student at the Software Engineering Institute of [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and the [Shanghai Innovation Institute](https://www.sii.edu.cn/) (SII), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). I am currently a visiting student at the [Test Lab](https://nus-test.github.io/people/) of the National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
 
+My full name is 邵语辰 (Shào Yǔchén), say it like “SH-ow YOO-chen.” The Chén is the dragon of the Chinese zodiac, my zodiac sign. Away from research, I'm usually learning languages (French at B1, plus some Spanish), travelling, and happily lost in history rabbit holes.
+
 Call me Yuchen, or "Shaw" if that is easier - my surname Shao (邵) sounds a lot like it. *Chen* (辰) in my given name is the dragon of the Chinese zodiac. When I am not doing research, I am usually learning languages (French, B1), travelling, or reading history.
 
 ## Research Interests
