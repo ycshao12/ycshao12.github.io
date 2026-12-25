@@ -17,7 +17,7 @@ My research centers on software engineering for AI and AI security. I study what
 
 <div class="contact-note">
   <div>👋 I'm always happy to chat about my research or potential collaborations.</div>
-  <div>Feel free to reach out at [ycshao@stu.ecnu.edu.cn](mailto:ycshao@stu.ecnu.edu.cn).</div>
+  <div>Feel free to reach out at <a href="mailto:ycshao@stu.ecnu.edu.cn">ycshao@stu.ecnu.edu.cn</a>.</div>
 </div>
 
 ## News
