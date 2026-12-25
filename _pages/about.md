@@ -9,7 +9,7 @@ redirect_from:
 
 I am a fourth-year Ph.D. student at [ECNU SA Labs](https://github.com/ecnusse), the Software Engineering Institute of [East China Normal University](https://english.ecnu.edu.cn/) (2023–) and the [Shanghai Innovation Institute](https://www.sii.edu.cn/) (SII), co-advised by [Prof. Chengcheng Wan](https://chengcheng-wan.github.io/) and [Prof. Ting Su](https://tingsu.github.io/). I am currently a visiting student at the [Test Lab](https://nus-test.github.io/people/) of the National University of Singapore, advised by [Prof. Manuel Rigger](https://www.manuelrigger.at/).
 
-My full name is 邵语辰 (Shào Yǔchén), say it like "shaw yoo-chun." The 辰 is the loong of the Chinese zodiac, my zodiac sign. 🐲 Outside the lab, you'll most likely find me learning languages (French at B1, plus some Spanish), travelling, or escaping into films, musicals, and history.
+My full name is 邵语辰 (Shào Yǔchén), say it like "shaw yoo-chun." The 辰 is the loong 🐲 of the Chinese zodiac, my zodiac sign. Outside the lab, you'll most likely find me learning languages (French at B1, plus some Spanish), travelling, or escaping into films, musicals, and history.
 
 ## Research Interests
 
