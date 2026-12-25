@@ -13,6 +13,9 @@ Yuchen Shao（邵语辰）is a fourth-year Ph.D. student of Software Engineering
 
 My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. In the longer term, I aim to help developers build AI systems that are reliable and trustworthy by design.
 
+## News
+- One misintegration case identified in our defect library Hydrangea has been officially and publicly assigned CVE-2025-45150.
+
 ## Publications
 <h3 class="pub-year">2027</h3>
 <div class="pub-item">
@@ -97,9 +100,6 @@ My research centers on software engineering for AI and AI security. I study what
     <div class="pub-links">[Paper](https://arxiv.org/abs/2407.05138) &middot; [Artifact](https://github.com/ecnusse/Hydrangea)</div>
   </div>
 </div>
-
-## News
-- One misintegration case identified in our defect library Hydrangea has been officially and publicly assigned CVE-2025-45150.
 
 ## Awards
 1. National Scholarship, 2026
