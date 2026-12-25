@@ -24,6 +24,10 @@ My research centers on software engineering for AI and AI security. I study what
 - <span class="news-date">Feb 2026</span> Gave a talk on "From Empirical Study to Runtime Mitigation: Addressing Integration Failures in LLM-Enabled Software" at the NUS TEST Lab. <a href="https://nus-test.github.io/event/260211/">Link</a> 🎤
 - <span class="news-date">2026</span> Our paper <strong>Datura</strong> was accepted by <strong>ISSTA 2026</strong> and received the Artifact Available, Functional and Reusable badges. 🥇
 - <span class="news-date">2026</span> Our paper <strong>Comfrey</strong> was accepted by <strong>ICSE 2026</strong>. 📄
+- <span class="news-date">2026</span> Our paper on the fundamental design decisions of retrieval-augmented generation systems was accepted by <strong>TOSEM 2026</strong>. 📄
+- <span class="news-date">2026</span> Our paper on detecting LLM jailbreaks via attention divergence was accepted by <strong>WWW 2026</strong>. 📄
+- <span class="news-date">2026</span> Our paper on real-world text-to-SQL errors was accepted by <strong>FSE 2026</strong>. 📄
+- <span class="news-date">2026</span> Our paper on multi-modal storage was accepted by <strong>FAST 2026</strong> (WiPs and Posters). 📄
 - <span class="news-date">2026</span> Awarded the <strong>National Scholarship</strong>. 🎓
 - <span class="news-date">2026</span> Awarded the <strong>CSC Joint Ph.D. Student Scholarship</strong>. ✈️
 - <span class="news-date">2026</span> Third Prize in the 11th Innovation and Entrepreneurship Competition, East China Normal University. 🏅
