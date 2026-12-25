@@ -1,81 +1,108 @@
 /* ==========================================================================
-   Custom refined purple styling for Yuchen Shao's homepage
-   Overrides the default academicpages theme without changing the template.
+   Minimal Light inspired blue styling for Yuchen Shao's homepage
+   Kept intentionally close to the template's palette and typography.
    ========================================================================== */
 
 :root {
-  --global-base-color: #5d54a3;
+  --global-base-color: #003366;
   --global-bg-color: #ffffff;
-  --global-border-color: #e8e5f0;
-  --global-code-background-color: #f5f3fa;
-  --global-code-text-color: #413956;
-  --global-link-color: #4b418c;
-  --global-link-color-hover: #352d66;
-  --global-link-color-visited: #6f68a0;
-  --global-masthead-link-color: #40384e;
-  --global-masthead-link-color-hover: #4b418c;
-  --global-text-color: #332c3f;
-  --global-text-color-light: #817a91;
-  --global-thead-color: #efecf6;
+  --global-border-color: #e5e5e5;
+  --global-code-background-color: #f8f8f8;
+  --global-code-text-color: #333333;
+  --global-link-color: #3399cc;
+  --global-link-color-hover: #006699;
+  --global-link-color-visited: #5f9fc0;
+  --global-masthead-link-color: #444444;
+  --global-masthead-link-color-hover: #006699;
+  --global-text-color: #595959;
+  --global-text-color-light: #777777;
+  --global-thead-color: #e5e5e5;
 
-  --cat-accent: #5d54a3;
-  --cat-accent-deep: #463c82;
-  --cat-accent-soft: #eeebf8;
+  --ml-heading: #043361;
+  --ml-link: #3399cc;
+  --ml-link-hover: #006699;
+  --ml-text: #595959;
+  --ml-strong: #222222;
+  --ml-border: #e5e5e5;
 }
 
 ::selection {
-  background: #e4def7;
-  color: #3a2f66;
+  background: #cfe8f5;
+  color: #043361;
 }
 
 body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-family: "Crimson Pro", "Source Serif 4", "Songti SC", "STSong", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ml-text);
   background: #ffffff;
 }
 
+/* Keep monospace bits and sans fallbacks sensible */
+code, pre, kbd, samp, tt {
+  font-family: "Ubuntu Mono", Monaco, Consolas, "Lucida Console", monospace;
+}
+
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Avenir Next", Avenir, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-family: "Crimson Pro", "Source Serif 4", "Songti SC", "STSong", Georgia, serif;
+  color: var(--ml-heading);
+  font-weight: 600;
+  letter-spacing: 0;
 }
 
-/* Section headings are strong, body text stays normal */
-.page__content {
-  h2, h3, h4, h5, h6 {
-    color: #2d2638;
-  }
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.page__content h4,
+.page__content h5,
+.page__content h6 {
+  color: var(--ml-heading);
 }
 
-/* Restore normal weight for body text that inherited bold */
+/* Body and list text sits at a normal weight */
 .page__content p,
 .page__content li,
 .page__content blockquote {
   font-weight: 400;
+  color: var(--ml-text);
 }
 
+strong {
+  color: var(--ml-strong);
+  font-weight: 600;
+}
+
+/* Links follow the Minimal Light blue */
 a {
+  color: var(--ml-link);
   -webkit-transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
   transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
+
+  &:hover {
+    color: var(--ml-link-hover);
+  }
 }
 
 /* Masthead: white, crisp, quiet */
 .masthead {
-  background: rgba(255, 255, 255, 0.92);
-  -webkit-backdrop-filter: saturate(120%) blur(10px);
-  backdrop-filter: saturate(120%) blur(10px);
-  border-bottom: 1px solid #e8e5f0;
+  background: rgba(255, 255, 255, 0.94);
+  -webkit-backdrop-filter: saturate(110%) blur(8px);
+  backdrop-filter: saturate(110%) blur(8px);
+  border-bottom: 1px solid var(--ml-border);
   box-shadow: none;
 }
 
 .masthead__menu-item--lg a {
-  color: #2d2638;
-  font-weight: 700;
+  color: #222222;
+  font-weight: 600;
 
   &:hover {
-    color: var(--cat-accent-deep);
+    color: var(--ml-link-hover);
   }
 }
 
@@ -83,68 +110,60 @@ a {
   position: relative;
 
   &:hover {
-    color: var(--cat-accent-deep);
+    color: var(--ml-link-hover);
   }
 }
 
-/* A single refined violet underline for section headings */
+/* Section headings keep a minimal vertical rhythm with a fine rule */
 .page__content h2 {
   position: relative;
-  padding-bottom: 0.45em;
-  border-bottom: 1px solid var(--global-border-color);
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--ml-border);
+  font-weight: 600;
+  color: var(--ml-heading);
 
   &::after {
     content: "";
     position: absolute;
     left: 0;
     bottom: -1px;
-    width: 3.2em;
+    width: 2.8em;
     height: 2px;
     border-radius: 2px;
-    background: linear-gradient(90deg, #5d54a3, #bab1e0);
+    background: var(--ml-heading);
   }
 }
 
 /* Inline code */
 p > code,
 li > code {
-  background: var(--global-code-background-color);
-  border-color: var(--global-thead-color);
-  color: var(--global-code-text-color);
+  background: #f7f7f7;
+  border-color: var(--ml-border);
+  color: #333333;
 }
 
-/* Publication entries: keep the default single-line flow elements normal */
-.page__content ul li,
-.page__content ol li {
-  font-weight: 400;
-}
-
-/* Only the publication title is emphasized */
+/* Publication entries */
 .page__content .pub-title {
-  font-weight: 700;
-  color: #2d2638;
+  font-weight: 600;
+  color: #222222;
 }
 
-/* Author highlighter: name only, no forced bold */
 .page__content .pub-name {
-  color: #4b418c;
+  color: var(--ml-heading);
   font-weight: 600;
 }
 
-/* Award lines: italic, normal weight, muted violet-gray */
 .page__content .pub-note {
   font-style: italic;
   font-weight: 400;
-  color: #6a6178;
+  color: #666666;
 }
 
-/* Venue line: muted and refined */
 .page__content .pub-venue {
   font-weight: 400;
-  color: #554b6b;
+  color: #444444;
 }
 
-/* Paper / Artifact links stay as normal inline links */
 .page__content .pub-links {
   font-weight: 400;
 }
@@ -153,14 +172,14 @@ li > code {
 .author__avatar {
   img {
     border-radius: 50%;
-    box-shadow: 0 8px 22px rgba(72, 60, 130, 0.16);
+    box-shadow: 0 8px 22px rgba(4, 51, 97, 0.16);
     -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 
     &:hover {
       -webkit-transform: scale(1.03);
       transform: scale(1.03);
-      box-shadow: 0 12px 28px rgba(72, 60, 130, 0.22);
+      box-shadow: 0 12px 28px rgba(4, 51, 97, 0.22);
     }
 
     @include breakpoint($large) {
@@ -170,9 +189,10 @@ li > code {
 }
 
 .sidebar .author__name {
+  font-family: "Crimson Pro", "Source Serif 4", Georgia, serif;
   font-size: $type-size-4;
-  font-weight: 700;
-  color: #2d2638;
+  font-weight: 600;
+  color: var(--ml-heading);
 }
 
 .sidebar .author__bio {
@@ -187,14 +207,14 @@ li > code {
   transition: color 0.18s ease, background 0.18s ease;
 
   &:hover {
-    background: rgba(238, 235, 248, 0.8);
+    background: #eef6fb;
     text-decoration: none;
-    color: #352d66;
+    color: var(--ml-link-hover);
   }
 }
 
 .author__urls .icon-pad-right {
-  color: var(--cat-accent);
+  color: var(--ml-link);
 }
 
 ul.social-icons li {
@@ -205,15 +225,15 @@ ul.social-icons li {
 
 /* Link lists in publication entries */
 .page__content li > a[href] {
-  color: var(--global-link-color);
+  color: var(--ml-link);
 }
 
 /* Softer buttons */
 .btn {
-  box-shadow: 0 2px 8px rgba(72, 60, 130, 0.08);
+  box-shadow: 0 2px 8px rgba(4, 51, 97, 0.08);
 }
 
 /* Horizontal rules */
 hr {
-  border-top: 1px solid #efecf6;
+  border-top: 1px solid var(--ml-border);
 }
