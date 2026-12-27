@@ -44,6 +44,7 @@ My research centers on software engineering for AI and AI security. I study what
   <div>Feel free to reach out at <a href="mailto:ycshao@stu.ecnu.edu.cn">ycshao@stu.ecnu.edu.cn</a>.</div>
 </div>
 
+
 ## Publications
 <h3 class="pub-year">Preprints</h3>
 <div class="pub-item">
@@ -66,15 +67,15 @@ My research centers on software engineering for AI and AI security. I study what
 
 <h3 class="pub-year">2027</h3>
 <div class="pub-item">
-  <div class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</div>
-  <div class="pub-authors">Ziqun Bao, Xinyu Zhang, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan*</div>
-  <div class="pub-venue">The Fifteenth International Conference on Learning Representations (ICLR 2027)</div>
+  <div class="pub-title">FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval</div>
+  <div class="pub-authors">Long Yang, <span class="pub-name">Yuchen Shao</span>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan*, Liang Shi*</div>
+  <div class="pub-venue">IEEE Transactions on Computers (TC)</div>
 </div>
 
 <div class="pub-item">
-  <div class="pub-title">FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval</div>
-  <div class="pub-authors">Long Yang, Yu Mao, <span class="pub-name">Yuchen Shao</span>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan*, Liang Shi*</div>
-  <div class="pub-venue">IEEE Transactions on Computers (TC)</div>
+  <div class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</div>
+  <div class="pub-authors">Ziqun Bao, Xinyu Zhang, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan*</div>
+  <div class="pub-venue">The Fifteenth International Conference on Learning Representations (ICLR 2027)</div>
 </div>
 
 <h3 class="pub-year">2026</h3>
@@ -150,12 +151,11 @@ My research centers on software engineering for AI and AI security. I study what
 
 ## Awards
 1. National Scholarship, 2026
-2. Joint Ph.D Student Scholarship, CSC, 2026
-3. Third Prize, 11th Innovation and Entrepreneurship Competition, East China Normal University, 2026
-4. CCF Research Achievement Prototype System Competition Outstanding Award, 2025
-5. Outstanding Graduate Award, Shanghai, 2023
-6. Shanghai Municipal Scholarship, 2022
-7. Outstanding Volunteer, Shanghai University, 2020
+2. Third Prize, 11th Innovation and Entrepreneurship Competition, East China Normal University, 2026
+3. CCF Research Achievement Prototype System Competition Outstanding Award, 2025
+4. Outstanding Graduate Award, Shanghai, 2023
+5. Shanghai Municipal Scholarship, 2022
+6. Outstanding Volunteer, Shanghai University, 2020
 
 ## Service and Talks
 1. [Review] Conference reviewer for TOSEM 2026
