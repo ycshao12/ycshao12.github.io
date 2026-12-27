@@ -164,10 +164,6 @@ a {
 
 /* Wider author sidebar and roomier main content */
 @include breakpoint($large) {
-  .author-top {
-    @include full();
-  }
-
   .sidebar {
     @include span(3 of 12);
     margin-right: 0;
@@ -180,6 +176,10 @@ a {
 
   .sidebar {
     max-width: 360px;
+  }
+
+  .author-top {
+    margin-bottom: 1.2em;
   }
 }
 
