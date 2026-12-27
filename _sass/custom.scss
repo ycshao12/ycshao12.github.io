@@ -37,6 +37,7 @@ body {
   font-family: "Crimson Pro", "Source Serif 4", "Songti SC", "STSong", Georgia, serif;
   font-size: 16px;
   line-height: 1.55;
+  font-weight: 300;
   color: var(--ml-text);
   background: #ffffff;
 }
@@ -95,6 +96,22 @@ a {
   backdrop-filter: saturate(110%) blur(8px);
   border-bottom: 1px solid var(--ml-border);
   box-shadow: none;
+}
+
+/* Wider author sidebar and roomier main content */
+@include breakpoint($large) {
+  .sidebar {
+    @include span(3 of 12);
+  }
+
+  .page {
+    @include span(9 of 12 last);
+    @include prefix(0.5 of 12);
+  }
+
+  .sidebar {
+    max-width: 360px;
+  }
 }
 
 .masthead__menu-item--lg a {

@@ -19,23 +19,20 @@ My research centers on software engineering for AI and AI security. I study what
 <div class="research-flow">
   <div class="flow-stage">
     <div class="flow-dot">01</div>
-    <div class="flow-title">Empirical Study</div>
-    <div class="flow-desc">Understanding how AI components behave inside real software systems</div>
-    <div class="flow-paper">Hydrangea · ICSE'25</div>
+    <div class="flow-title">Study</div>
+    <div class="flow-desc">Understanding how AI components actually behave in real software systems</div>
   </div>
   <div class="flow-arrow">→</div>
   <div class="flow-stage">
     <div class="flow-dot">02</div>
-    <div class="flow-title">Testing</div>
-    <div class="flow-desc">Designing techniques that expose failure modes systematically</div>
-    <div class="flow-paper">Datura · ISSTA'26</div>
+    <div class="flow-title">Detect</div>
+    <div class="flow-desc">Designing techniques that surface failure modes systematically</div>
   </div>
   <div class="flow-arrow">→</div>
   <div class="flow-stage">
     <div class="flow-dot">03</div>
-    <div class="flow-title">Mitigation</div>
-    <div class="flow-desc">Detecting and recovering from failures at run time</div>
-    <div class="flow-paper">Comfrey · ICSE'26</div>
+    <div class="flow-title">Repair</div>
+    <div class="flow-desc">Mitigating and recovering from failures at run time</div>
   </div>
 </div>
 
