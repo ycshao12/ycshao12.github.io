@@ -65,15 +65,15 @@ My research centers on software engineering for AI and AI security. I study what
 
 <h3 class="pub-year">2027</h3>
 <div class="pub-item">
-  <div class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</div>
-  <div class="pub-authors">Ziqun Bao, Xinyu Zhang, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan*</div>
-  <div class="pub-venue">The Fifteenth International Conference on Learning Representations (ICLR 2027)</div>
-</div>
-
-<div class="pub-item">
   <div class="pub-title">FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval</div>
   <div class="pub-authors">Long Yang, <span class="pub-name">Yuchen Shao</span>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan*, Liang Shi*</div>
   <div class="pub-venue">IEEE Transactions on Computers (TC)</div>
+</div>
+
+<div class="pub-item">
+  <div class="pub-title">Harmful SFT Leaves a Continuous Trace in LLM Checkpoint Updates</div>
+  <div class="pub-authors">Ziqun Bao, Xinyu Zhang, <span class="pub-name">Yuchen Shao</span>, Chengcheng Wan*</div>
+  <div class="pub-venue">The Fifteenth International Conference on Learning Representations (ICLR 2027)</div>
 </div>
 
 <h3 class="pub-year">2026</h3>
