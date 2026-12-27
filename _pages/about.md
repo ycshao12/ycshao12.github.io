@@ -1,10 +1,7 @@
 ---
 permalink: /
 title: "About Me"
-author_profile: false
-author_top: true
-show_title: false
-news_sidebar: true
+author_profile: true
 redirect_from: 
   - /about/
   - /about.html
@@ -43,6 +40,8 @@ My research centers on software engineering for AI and AI security. I study what
   <div>Feel free to reach out at <a href="mailto:ycshao@stu.ecnu.edu.cn">ycshao@stu.ecnu.edu.cn</a>.</div>
 </div>
 
+## News
+{% include news-list.html %}
 
 ## Publications
 <h3 class="pub-year">Preprints</h3>
