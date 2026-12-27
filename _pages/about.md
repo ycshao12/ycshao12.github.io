@@ -28,7 +28,6 @@ My research centers on software engineering for AI and AI security. I study what
   <li>📝 <span class="news-date">Oct 2026</span> Serving as a journal reviewer for <strong>TOSEM 2026</strong>.</li>
   <li>🥇 <span class="news-date">Aug 2026</span> Our paper <strong>Datura</strong> received the Artifact Available, Functional and Reusable badges.</li>
   <li>🏅 <span class="news-date">Aug 2026</span> Third Prize in the 11th Innovation and Entrepreneurship Competition, East China Normal University.</li>
-  <li>✈️ <span class="news-date">Jun 2026</span> Awarded the <strong>CSC Joint Ph.D. Student Scholarship</strong>.</li>
   <li>📄 <span class="news-date">Apr 2026</span> Our paper <strong>Datura</strong> was accepted by <strong>ISSTA 2026</strong>.</li>
   <li>📄 <span class="news-date">Apr 2026</span> Our paper on the fundamental design decisions of retrieval-augmented generation systems was accepted by <strong>TOSEM 2026</strong>.</li>
   <li>📄 <span class="news-date">Mar 2026</span> Our paper on real-world text-to-SQL errors was accepted by <strong>FSE 2026</strong>.</li>
@@ -149,12 +148,11 @@ My research centers on software engineering for AI and AI security. I study what
 
 ## Awards
 1. National Scholarship, 2026
-2. Joint Ph.D Student Scholarship, CSC, 2026
-3. Third Prize, 11th Innovation and Entrepreneurship Competition, East China Normal University, 2026
-4. CCF Research Achievement Prototype System Competition Outstanding Award, 2025
-5. Outstanding Graduate Award, Shanghai, 2023
-6. Shanghai Municipal Scholarship, 2022
-7. Outstanding Volunteer, Shanghai University, 2020
+2. Third Prize, 11th Innovation and Entrepreneurship Competition, East China Normal University, 2026
+3. CCF Research Achievement Prototype System Competition Outstanding Award, 2025
+4. Outstanding Graduate Award, Shanghai, 2023
+5. Shanghai Municipal Scholarship, 2022
+6. Outstanding Volunteer, Shanghai University, 2020
 
 ## Service and Talks
 1. [Review] Conference reviewer for TOSEM 2026
