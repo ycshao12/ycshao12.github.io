@@ -4,9 +4,18 @@
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
 
-# main:
-#   - title: "Publications"
-#     url: /publications/
+main:
+  - title: "About"
+    url: /
+
+  - title: "Publications"
+    url: "#publications"
+
+  - title: "CV"
+    url: /cv/
+
+  - title: "Google Scholar"
+    url: https://scholar.google.com/citations?user=a_-HKpUAAAAJ&hl=zh-CN
 
 #   - title: "Talks"
 #     url: /talks/    
