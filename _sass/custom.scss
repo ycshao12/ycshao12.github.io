@@ -175,7 +175,7 @@ li > code {
 /* Avatar */
 .author__avatar {
   img {
-    border-radius: 50%;
+    border-radius: 8px !important;
     box-shadow: 0 8px 22px rgba(4, 51, 97, 0.16);
     -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
