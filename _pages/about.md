@@ -2,6 +2,7 @@
 permalink: /
 title: "About Me"
 author_profile: true
+news_sidebar: true
 redirect_from: 
   - /about/
   - /about.html
@@ -15,33 +16,33 @@ My full name is 邵语辰 (Shào Yǔchén), say it like "shaw yoo-chun." The 辰
 
 My research centers on software engineering for AI and AI security. I study what happens when AI capabilities become part of real software systems: how they fail, how to test them effectively, and how to keep them dependable and secure. In the longer term, I aim to help developers build AI systems that are reliable and trustworthy by design.
 
+<div class="research-flow">
+  <div class="flow-stage">
+    <div class="flow-dot">01</div>
+    <div class="flow-title">Empirical Study</div>
+    <div class="flow-desc">Understanding how AI components behave inside real software systems</div>
+    <div class="flow-paper">Hydrangea · ICSE'25</div>
+  </div>
+  <div class="flow-arrow">→</div>
+  <div class="flow-stage">
+    <div class="flow-dot">02</div>
+    <div class="flow-title">Testing</div>
+    <div class="flow-desc">Designing techniques that expose failure modes systematically</div>
+    <div class="flow-paper">Datura · ISSTA'26</div>
+  </div>
+  <div class="flow-arrow">→</div>
+  <div class="flow-stage">
+    <div class="flow-dot">03</div>
+    <div class="flow-title">Mitigation</div>
+    <div class="flow-desc">Detecting and recovering from failures at run time</div>
+    <div class="flow-paper">Comfrey · ICSE'26</div>
+  </div>
+</div>
+
 <div class="contact-note">
   <div>👋 I'm always happy to chat about my research or potential collaborations.</div>
   <div>Feel free to reach out at <a href="mailto:ycshao@stu.ecnu.edu.cn">ycshao@stu.ecnu.edu.cn</a>.</div>
 </div>
-
-## News
-<ul class="news-list">
-  <li>📄 <span class="news-date">Dec 2026</span> Our paper on harmful SFT traces in LLM checkpoint updates was accepted by <strong>ICLR 2027</strong>.</li>
-  <li>📄 <span class="news-date">Dec 2026</span> Our paper on an efficient lightweight multi-modal storage format was accepted by <strong>TC</strong>.</li>
-  <li>🎓 <span class="news-date">Oct 2026</span> Awarded the <strong>National Scholarship</strong>.</li>
-  <li>📝 <span class="news-date">Oct 2026</span> Serving as a journal reviewer for <strong>TOSEM 2026</strong>.</li>
-  <li>🥇 <span class="news-date">Aug 2026</span> Our paper <strong>Datura</strong> received the Artifact Available, Functional and Reusable badges.</li>
-  <li>🏅 <span class="news-date">Aug 2026</span> Third Prize in the 11th Innovation and Entrepreneurship Competition, East China Normal University.</li>
-  <li>✈️ <span class="news-date">Jun 2026</span> Awarded the <strong>CSC Joint Ph.D. Student Scholarship</strong>.</li>
-  <li>📄 <span class="news-date">Apr 2026</span> Our paper <strong>Datura</strong> was accepted by <strong>ISSTA 2026</strong>.</li>
-  <li>📄 <span class="news-date">Apr 2026</span> Our paper on the fundamental design decisions of retrieval-augmented generation systems was accepted by <strong>TOSEM 2026</strong>.</li>
-  <li>📄 <span class="news-date">Mar 2026</span> Our paper on real-world text-to-SQL errors was accepted by <strong>FSE 2026</strong>.</li>
-  <li>🎤 <span class="news-date">Feb 2026</span> Gave a talk on "From Empirical Study to Runtime Mitigation: Addressing Integration Failures in LLM-Enabled Software" at the NUS TEST Lab. <a href="https://nus-test.github.io/event/260211/">Link</a></li>
-  <li>📄 <span class="news-date">Feb 2026</span> Our paper on multi-modal storage was accepted by <strong>FAST 2026</strong> (WiPs and Posters).</li>
-  <li>📝 <span class="news-date">Feb 2026</span> Serving as a conference reviewer for <strong>WWW 2026</strong>.</li>
-  <li>📄 <span class="news-date">Jan 2026</span> Our paper <strong>Comfrey</strong> was accepted by <strong>ICSE 2026</strong>.</li>
-  <li>📄 <span class="news-date">Jan 2026</span> Our paper on detecting LLM jailbreaks via attention divergence was accepted by <strong>WWW 2026</strong>.</li>
-  <li>🏆 <span class="news-date">Dec 2025</span> CCF Research Achievement Prototype System Competition Outstanding Award.</li>
-  <li>🥇 <span class="news-date">2025</span> Our paper <strong>Are LLMs Correctly Integrated into Software Systems?</strong> received the Youth Outstanding Paper Award from the Shanghai Association for Artificial Intelligence.</li>
-  <li>📄 <span class="news-date">Aug 2025</span> One misintegration case identified in our defect library Hydrangea has been officially assigned <a href="https://www.cve.org/CVERecord?id=CVE-2025-45150">CVE-2025-45150</a>.</li>
-  <li>📄 <span class="news-date">Jan 2025</span> Our paper <strong>Are LLMs Correctly Integrated into Software Systems?</strong> was accepted by <strong>ICSE 2025</strong>.</li>
-</ul>
 
 ## Publications
 <h3 class="pub-year">Preprints</h3>
