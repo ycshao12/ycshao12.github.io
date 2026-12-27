@@ -1,7 +1,9 @@
 ---
 permalink: /
 title: "About Me"
-author_profile: true
+author_profile: false
+author_top: true
+show_title: false
 news_sidebar: true
 redirect_from: 
   - /about/
