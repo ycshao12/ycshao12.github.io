@@ -72,7 +72,7 @@ My research centers on software engineering for AI and AI security. I study what
 
 <div class="pub-item">
   <div class="pub-title">FFSlim: An Efficient and Lightweight Format for Multi-modal Data Storage and Retrieval</div>
-  <div class="pub-authors">Long Yang, Yu Mao, <span class="pub-name">Yuchen Shao</span>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan*, Liang Shi*</div>
+  <div class="pub-authors">Long Yang, <span class="pub-name">Yuchen Shao</span>, Yumiao Zhao, Yaqi Li, Xuan Liu, Xiaolong Shen, Tao Yu, Gezi Li, Jing Wang, Chengcheng Wan*, Liang Shi*</div>
   <div class="pub-venue">IEEE Transactions on Computers (TC)</div>
 </div>
 
