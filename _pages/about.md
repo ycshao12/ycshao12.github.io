@@ -156,8 +156,9 @@ My research centers on software engineering for AI and AI security. I study what
 6. Outstanding Volunteer, Shanghai University, 2020
 
 ## Service and Talks
-1. [Review] Conference reviewer for TOSEM 2026
-2. [Talk] "From Empirical Study to Runtime Mitigation: Addressing Integration Failures in LLM-Enabled Software" in NUS-TEST Lab, February 2026. [[Link](https://nus-test.github.io/event/260211/)]
-3. [Review] Conference reviewer for WWW 2026
-4. [Talk] "Are LLMs Correctly Integrated into Software Systems?" at ICSE '25, May 2025
-5. [Teaching] TA of "Cloud Computing Technology", ECNU, 2023
+1. [Review] Conference reviewer for TOSEM 2027
+2. [Review] Conference reviewer for TOSEM 2026
+3. [Talk] "From Empirical Study to Runtime Mitigation: Addressing Integration Failures in LLM-Enabled Software" in NUS-TEST Lab, February 2026. [[Link](https://nus-test.github.io/event/260211/)]
+4. [Review] Conference reviewer for WWW 2026
+5. [Talk] "Are LLMs Correctly Integrated into Software Systems?" at ICSE '25, May 2025
+6. [Teaching] TA of "Cloud Computing Technology", ECNU, 2023
